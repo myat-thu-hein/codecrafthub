@@ -15,6 +15,8 @@ const DATA_FILE = path.join(__dirname, 'courses.json');
 const VALID_STATUSES = ['Not Started', 'In Progress', 'Completed'];
 
 // Middleware: parse JSON request bodies into req.body
+const cors = require('cors');
+app.use(cors());
 app.use(express.json());
 
 // ---------- Helper functions ----------
